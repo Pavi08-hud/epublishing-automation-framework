@@ -1,0 +1,23 @@
+# Maven build output
+target/
+
+# Test output
+test-output/
+report.html
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
